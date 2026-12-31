@@ -76483,3 +76483,11 @@ To https://github.com/ymorin-edu/suite-logistique-darboux.git
    c606f6da..9cd058c2  main -> main
 Pousse avec succes.
 ----- 31/12/2026  1:44:19,63 -----
+warning: in the working copy of 'push.log', LF will be replaced by CRLF the next time Git touches it
+push.log
+[main 8334730c] Mise a jour du site - 2026-12-31 01:44
+ 1 file changed, 8 insertions(+)
+To https://github.com/ymorin-edu/suite-logistique-darboux.git
+   9cd058c2..8334730c  main -> main
+Pousse avec succes.
+----- 31/12/2026  1:54:19,63 -----
